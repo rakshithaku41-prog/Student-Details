@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Details</title>
+    </head>
+    <body>
+        <form style="width:580px;">
+            <fieldset>
+                <legend>Personal details</legend>
+                <table>
+            <tr><td><label>First Name</label></td>
+            <td><input type="text" placeholder="ex:Rakshitha" required/></td></tr>
+            <tr><td><lable>Last Name</lable></td>
+            <td><input type="text" placeholder="ex:Madiwall" required/></td></tr>
+            <tr><td><lable>Email</lable></td>
+            <td><input type="email"required/></td></tr>
+            <tr><td><label>Phone Number</label></td>
+            <td><input type="tel" maxlength="10"/></td></tr>
+            </table>
+             </fieldset>
+             <br>
+             <fieldset>
+                <legend>Education_Details</legend><br>
+                <lable>Department</lable><br><br>
+                <input type="radio" id="cs" name="dept">
+                <lable for="cs">Computer Science</lable>
+                 <input type="radio" id="ec" name="dept">
+                 <lable for="ec">Electronic and Communication</lable>
+                  <input type="radio" id="mech" name="dept">
+                 <lable for="mech">Mechanical</lable>
+                  <input type="radio" id="civil" name="dept">
+                 <lable for="civil"> Civil</lable><br><br>
+                 <label>Year of Graduation</label>
+                 <input list="yoga"><br><br>
+                 <datalist id="yoga">
+                    <option value="2020">2020</option>
+                    <option value="2021">2021</option>
+                    <option value="2022">2022</option>
+                    <option value="2023">2023</option>
+                    <option value="2024">2024</option>
+                 </datalist>
+                 <lable>
+                    Skills
+                 </lable><br><br>
+                 <input type="checkbox" id="java">
+                 <lable for="Java">Java</lable><br>
+                 <input type="checkbox" id="html">
+                 <lable for="html">HTML</lable><br>
+                 <input type="checkbox" id="sql">
+                 <lable for="sql">SQL</lable><br>
+                 <input type="checkbox" id="css">
+                 <lable for="css">CSS</lable><br>
+             </fieldset>
+             <input type="submit">
+        </form>
+    </body>
+</html>
